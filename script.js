@@ -21,7 +21,7 @@ if (CONTACTS.email && CONTACTS.email !== 'EMAIL_PLACEHOLDER') {
 } else {
   emailButton.addEventListener('click', event => {
     event.preventDefault();
-    alert('Контактный адрес электронной почты ещё не добавлен. Укажите его в файле script.js.');
+    alert('Контактный адрес электронной почты пока не добавлен.');
   });
 }
 
